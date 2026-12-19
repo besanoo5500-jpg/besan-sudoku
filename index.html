@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f1e9">
+  <title>عالم السودوكو | تعلّم، فكّر، واستمتع</title>
+  <style>
+    :root{--purple:#7565a5;--purple-dark:#514477;--lavender:#eee9f7;--lavender-2:#f7f4fb;--beige:#f7f1e9;--cream:#fffdf9;--ink:#322d3d;--muted:#777181;--line:#e8e1ee;--peach:#ead8c6;--shadow:0 16px 45px rgba(76,61,103,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--beige);color:var(--ink);font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.85}a{color:inherit}button,input,select{font:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.topbar{padding:19px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--purple-dark);font-size:1.22rem;font-weight:800}.brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:var(--lavender);font-size:1.35rem}.nav-links{display:flex;align-items:center;gap:25px}.nav-links a{text-decoration:none;font-size:.93rem;color:#5e5967;transition:color .2s}.nav-links a:hover{color:var(--purple)}.button{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 21px;border:0;border-radius:14px;background:var(--purple);color:white;text-decoration:none;font-weight:700;cursor:pointer;box-shadow:0 7px 18px rgba(117,101,165,.18);transition:transform .2s,background .2s}.button:hover{background:var(--purple-dark);transform:translateY(-2px)}.button.soft{background:var(--lavender);color:var(--purple-dark);box-shadow:none}.hero{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:45px;padding:45px 0 75px}.eyebrow{display:inline-block;padding:5px 13px;border-radius:30px;background:#eee7f4;color:var(--purple-dark);font-size:.85rem;font-weight:700}.hero h1{font-size:clamp(2.25rem,5vw,4rem);line-height:1.25;letter-spacing:-1.5px;margin:18px 0 14px;color:var(--purple-dark)}.hero h1 span{color:#a17f69}.hero p{max-width:570px;color:var(--muted);font-size:1.08rem;margin:0 0 25px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-art{position:relative;padding:25px;background:#eee8f3;border-radius:38px;overflow:hidden}.hero-art:before,.hero-art:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.42)}.hero-art:before{width:180px;height:180px;top:-65px;right:-50px}.hero-art:after{width:120px;height:120px;bottom:-46px;left:-30px}.hero-art img{position:relative;z-index:1;display:block;width:100%;border-radius:24px;box-shadow:var(--shadow)}.section{padding:66px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 34px}.section-head .eyebrow{margin-bottom:9px}.section h2{font-size:clamp(1.7rem,3vw,2.35rem);line-height:1.4;color:var(--purple-dark);margin:5px 0 10px}.section-head p,.body-copy{color:var(--muted);margin:0}.surface{background:var(--cream)}.intro-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:22px;align-items:stretch}.card{background:white;border:1px solid var(--line);border-radius:24px;padding:27px;box-shadow:var(--shadow)}.card h3{margin:0 0 9px;color:var(--purple-dark);font-size:1.18rem}.card p{margin:0;color:var(--muted)}.fact-card{background:var(--lavender-2);display:flex;flex-direction:column;justify-content:center}.fact-number{font-size:2.6rem;color:var(--purple);font-weight:800;line-height:1.2}.fact-card p{margin-top:7px}.rules-grid,.benefits-grid,.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.rule-card,.benefit-card{padding:22px;background:white;border:1px solid var(--line);border-radius:20px}.icon{display:grid;place-items:center;width:45px;height:45px;border-radius:14px;background:var(--lavender);font-size:1.25rem;margin-bottom:12px}.rule-card h3,.benefit-card h3{margin:0 0 5px;color:var(--purple-dark);font-size:1.07rem}.rule-card p,.benefit-card p{margin:0;color:var(--muted);font-size:.94rem}.number-chip{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:9px;background:var(--lavender);color:var(--purple-dark);font-weight:800;margin-left:6px}.level-grid{grid-template-columns:repeat(4,1fr)}.level-card{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;text-align:center}.level-card h3{margin:0;color:var(--purple-dark)}.level-card p{margin:5px 0 13px;color:var(--muted);font-size:.9rem}.dots{color:#b39bc9;letter-spacing:4px}.level-card:nth-child(3) .dots,.level-card:nth-child(4) .dots{color:#8b78ae}.strategy-layout{display:grid;grid-template-columns:1fr 1fr;gap:22px}.strategy-box{background:white;border:1px solid var(--line);border-radius:22px;padding:26px}.strategy-box h3{color:var(--purple-dark);margin:0 0 13px}.strategy-box ul,.strategy-box ol{padding-right:23px;margin:0;color:var(--muted)}.strategy-box li{padding:4px 0}.tip{margin-top:17px;padding:14px 16px;border-radius:15px;background:#f6eee6;color:#685846;font-size:.93rem}.external-link{color:var(--purple-dark);font-weight:700;text-underline-offset:4px}.cta{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:32px 36px;border-radius:27px;background:var(--lavender);margin:12px 0 72px}.cta h2{margin:0;color:var(--purple-dark);font-size:1.55rem}.cta p{margin:5px 0 0;color:var(--muted)}footer{padding:23px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:.88rem}.mobile-menu{display:none}
+    @media(max-width:800px){.nav-links{gap:12px}.nav-links a:not(.button){display:none}.hero{grid-template-columns:1fr;padding:28px 0 55px;gap:25px}.hero-copy{text-align:center}.hero-copy p{margin-right:auto;margin-left:auto}.hero-actions{justify-content:center}.hero-art{max-width:560px;margin:auto}.intro-grid{grid-template-columns:1fr}.level-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.wrap{width:min(100% - 28px,1120px)}.nav{gap:8px}.brand{font-size:1rem}.brand-mark{width:36px;height:36px}.nav-links .button{padding:8px 12px;font-size:.86rem}.hero h1{font-size:2.3rem}.hero p{font-size:1rem}.hero-art{padding:13px;border-radius:25px}.hero-art img{border-radius:17px}.section{padding:48px 0}.rules-grid,.benefits-grid{grid-template-columns:1fr}.level-grid{gap:10px}.level-card{padding:16px 10px}.strategy-layout{grid-template-columns:1fr}.card{padding:22px}.cta{align-items:flex-start;flex-direction:column;padding:25px;margin-bottom:48px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="عالم السودوكو - الصفحة الرئيسية"><span class="brand-mark" aria-hidden="true">▦</span> عالم السودوكو</a>
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#about">عن اللعبة</a><a href="#rules">القواعد</a><a href="#levels">المستويات</a>
+        <a class="button" href="register.html" data-page="register.html">ابدأ رحلتك <span aria-hidden="true">←</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <span class="eyebrow">مساحة هادئة لعقلٍ فضولي</span>
+        <h1>أهلاً بك في<br><span>عالم السودوكو</span></h1>
+        <p>اكتشف متعة الأرقام، درّب ذهنك خطوةً خطوة، وتعلّم كيف تحوّل كل لغز إلى تحدٍ ممتع يمكنك الفوز به.</p>
+        <div class="hero-actions"><a class="button" href="#about">اكتشف اللعبة <span aria-hidden="true">↓</span></a><a class="button soft" href="register.html" data-page="register.html">أنشئ حساباً مجانياً</a></div>
+      </div>
+      <div class="hero-art">
+        <img alt="لوحة سودوكو ملونة تضم أرقاماً وأشكالاً هندسية لطيفة" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 460'%3E%3Crect width='640' height='460' rx='28' fill='%23fffdf9'/%3E%3Ccircle cx='545' cy='72' r='18' fill='%23ead8c6'/%3E%3Ccircle cx='93' cy='390' r='28' fill='%23e9e2f3'/%3E%3Ctext x='320' y='65' text-anchor='middle' font-family='Arial' font-size='27' font-weight='700' fill='%23514477'%3E%D9%84%D8%B9%D8%A8%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%3C/text%3E%3Crect x='170' y='100' width='300' height='300' rx='12' fill='%23fff' stroke='%237565a5' stroke-width='5'/%3E%3Cpath d='M270 100v300M370 100v300M170 200h300M170 300h300' stroke='%23c9bfdc' stroke-width='2'/%3E%3Cpath d='M270 100v300M370 100v300M170 200h300M170 300h300' stroke='%237565a5' stroke-width='4'/%3E%3Cg font-family='Arial' font-size='28' font-weight='700' text-anchor='middle' dominant-baseline='middle'%3E%3Ctext x='220' y='150' fill='%237565a5'%3E5%3C/text%3E%3Ctext x='320' y='150' fill='%23bc9579'%3E3%3C/text%3E%3Ctext x='420' y='150' fill='%237565a5'%3E7%3C/text%3E%3Ctext x='220' y='250' fill='%23bc9579'%3E6%3C/text%3E%3Ctext x='320' y='250' fill='%237565a5'%3E1%3C/text%3E%3Ctext x='420' y='250' fill='%23bc9579'%3E9%3C/text%3E%3Ctext x='220' y='350' fill='%237565a5'%3E8%3C/text%3E%3Ctext x='320' y='350' fill='%23bc9579'%3E2%3C/text%3E%3Ctext x='420' y='350' fill='%237565a5'%3E4%3C/text%3E%3C/g%3E%3C/svg%3E">
+      </div>
+    </section>
+
+    <section class="section surface" id="about">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">لعبة منطق لا تحتاج إلى حسابات</span><h2>ما هي السودوكو؟</h2><p>لغز بسيط في فكرته، غنيّ في تحدياته، وممتع لكل الأعمار.</p></div>
+        <div class="intro-grid">
+          <article class="card"><h3>حكاية شبكةٍ غيّرت معنى الاستراحة</h3><p>السودوكو لعبة أرقام منطقية تُلعب عادةً على شبكة من تسعة صفوف وتسعة أعمدة، مقسّمة إلى تسع مناطق صغيرة (3×3). تبدأ بعض الخانات بأرقام معطاة، ومهمتك إكمال الباقي وفق قواعد واضحة، من دون تخمين أو عمليات حسابية. تعود جذور فكرتها الحديثة إلى ألغاز المربعات اللاتينية، ثم ظهرت صيغة قريبة من الشبكة المعروفة اليوم في الولايات المتحدة عام 1979 باسم «Number Place». انتقلت إلى اليابان في الثمانينيات، وهناك اشتهرت باسم «سودوكو»، ثم انتشرت عالمياً في الصحف والكتب والتطبيقات منذ مطلع الألفية.</p></article>
+          <aside class="card fact-card"><span class="fact-number">9 × 9</span><p>شبكة واحدة، وتسع مناطق صغيرة، ومجموعة أرقام من 1 إلى 9. لا تحتاج إلا إلى التركيز والمنطق!</p></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="rules">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">ثلاث قواعد، ولغز ممتع</span><h2>قواعد السودوكو الأساسية</h2><p>كل رقم له مكان واحد في كل صف وعمود ومربع صغير.</p></div>
+        <div class="rules-grid">
+          <article class="rule-card"><span class="icon" aria-hidden="true">↔️</span><h3>الصفوف</h3><p>يحتوي كل صف على الأرقام من 1 إلى 9 مرة واحدة فقط، من دون تكرار.</p></article>
+          <article class="rule-card"><span class="icon" aria-hidden="true">↕️</span><h3>الأعمدة</h3><p>يحتوي كل عمود أيضاً على الأرقام من 1 إلى 9 مرة واحدة فقط.</p></article>
+          <article class="rule-card"><span class="icon" aria-hidden="true">▦</span><h3>المناطق 3×3</h3><p>تضم كل منطقة صغيرة الأرقام من 1 إلى 9 مرة واحدة، تماماً مثل الصف والعمود.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">أكثر من مجرد تسلية</span><h2>فوائد ممارسة السودوكو</h2><p>جلسة قصيرة مع لغز قد تكون استراحة ذكية ومفيدة.</p></div>
+        <div class="benefits-grid">
+          <article class="benefit-card"><span class="icon" aria-hidden="true">🧠</span><h3>تنشيط التفكير المنطقي</h3><p>تدرّب على ملاحظة الأنماط واستبعاد الاحتمالات بطريقة منظّمة.</p></article>
+          <article class="benefit-card"><span class="icon" aria-hidden="true">🎯</span><h3>تركيز وانتباه أفضل</h3><p>تساعدك متابعة الصفوف والأعمدة على التمهّل والانتباه للتفاصيل.</p></article>
+          <article class="benefit-card"><span class="icon" aria-hidden="true">🌿</span><h3>استراحة هادئة</h3><p>تمنحك فرصة للابتعاد عن الضوضاء والانغماس في تحدٍ ممتع.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="levels">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">اختر التحدي المناسب لك</span><h2>مستويات الصعوبة</h2><p>ابدأ بما يناسب خبرتك، ثم ارتقِ إلى مستوى أصعب عندما تصبح مستعداً.</p></div>
+        <div class="level-grid">
+          <article class="level-card"><h3>سهل</h3><p>بداية لطيفة مع خانات كثيرة واضحة.</p><span class="dots" aria-label="صعوبة منخفضة">● ● ○ ○</span></article>
+          <article class="level-card"><h3>متوسط</h3><p>يحتاج إلى ملاحظة واستبعاد الاحتمالات.</p><span class="dots" aria-label="صعوبة متوسطة">● ● ● ○</span></article>
+          <article class="level-card"><h3>صعب</h3><p>تحدٍ أكبر يتطلب استراتيجيات متقدمة.</p><span class="dots" aria-label="صعوبة عالية">● ● ● ●</span></article>
+          <article class="level-card"><h3>خبير</h3><p>للّاعبين المتمرّسين ومحبي التحدي.</p><span class="dots" aria-label="صعوبة عالية جداً">● ● ● ●</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface" id="strategies">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">خطوتك الأولى نحو الحل</span><h2>استراتيجيات تساعدك على البدء</h2><p>لا تتعجل ملء الخانات؛ اجمع المعلومات أولاً ودع المنطق يقودك.</p></div>
+        <div class="strategy-layout">
+          <article class="strategy-box"><h3>خطوات مرتبة للمبتدئين</h3><ol><li>افحص الصفوف والأعمدة والمربعات التي تحتوي على أرقام كثيرة.</li><li>حدّد الأرقام الناقصة في المنطقة أو الصف.</li><li>استبعد الرقم إذا كان موجوداً في الصف أو العمود أو المنطقة نفسها.</li><li>اكتب الرقم عندما يصبح الاحتمال الوحيد، ثم أعد الفحص.</li></ol></article>
+          <article class="strategy-box"><h3>عادات مفيدة أثناء اللعب</h3><ul><li>ابدأ بالأرقام التي تتكرر كثيراً في الشبكة.</li><li>دوّن الاحتمالات الصغيرة للخانات الصعبة إن أمكن.</li><li>انتقل إلى منطقة أخرى إذا توقفت، ثم عُد إليها لاحقاً.</li><li>راجع كل إدخال لتجنّب التكرار، ولا تخمّن.</li></ul><div class="tip"><strong>نصيحة:</strong> جرّب حل لغز سهل يومياً؛ التدرّج يجعل الاستراتيجيات أكثر وضوحاً.</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-label="موقع للعب السودوكو">
+      <div class="cta"><div><h2>هل ترغب في تجربة لغز الآن؟</h2><p>استكشف ألغازاً متنوعة وطبّق ما تعلّمته.</p></div><a class="external-link" href="https://www.websudoku.com/" target="_blank" rel="noopener noreferrer">زيارة Web Sudoku <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer><div class="wrap">صُمّم بحب لعشّاق التفكير الهادئ · عالم السودوكو</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
